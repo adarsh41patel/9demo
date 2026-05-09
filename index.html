@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body{
+      padding: 0;
+      margin: 0;
+    }
+
+    .flex-container{
+      background-color: indianred;
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      justify-content: space-evenly;
+      height: 400px;
+      align-items: center;
+    }
+
+
+
+    .flex-item{
+      background-color: wheat;
+      margin: 20px;
+      padding: 20px;
+      display: inline-block;
+      width: 100px;
+      text-align: center;
+    }
+
+    #One{
+      flex-grow: 1;
+
+    }
+    #Two{
+      flex-grow: 1;
+
+    }
+
+    #Three{
+      flex-grow: 1;
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="flex-container">
+      <div class="flex-item" id="One">One</div>
+      <div class="flex-item" id="Two">Two</div>
+      <!-- <div class="flex-item" id="Three">Three</div> -->
+      <!-- <div class="flex-item" id="Four">Four</div>
+      <div class="flex-item" id="Five">Five</div>
+      <div class="flex-item" id="Six">Six</div>
+      <div class="flex-item" id="Seven">Seven</div>
+      <div class="flex-item" id="Eight">Eight</div> -->
+  </div>
+  
+</body>
+</html>
